@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞中午一区一区_东莞午间生活指南_午休消费商圈</title>
+<meta name="description" content="东莞中午一区一区是立足东莞的午间生活服务品牌，专注午休时段餐饮、咖啡、书店与短时休憩空间的推荐与团购，覆盖南城等核心商圈。">
+<meta name="keywords" content="东莞中午一区一区,东莞午间生活指南,东莞午休消费商圈,午间餐饮推荐,午休咖啡,午间团购">
+<meta name="author" content="东莞中午一区一区">
+<link rel="canonical" href="https://www.zhongwuyiqu.com/">
+<meta property="og:title" content="东莞中午一区一区_东莞午间生活指南_午休消费商圈">
+<meta property="og:description" content="东莞中午一区一区：为东莞上班族提供午休时段餐饮、咖啡、书店与短时休憩空间的精选推荐。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f766e;
+  --brand-2:#14b8a6;
+  --brand-deep:#0b4f4a;
+  --accent:#f59e0b;
+  --ink:#14211f;
+  --ink-2:#3c4f4c;
+  --line:#dbe7e5;
+  --bg:#f4fbfa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,118,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Hiragino Sans GB","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand-2)}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;letter-spacing:0;
+  box-shadow:0 4px 12px rgba(20,184,166,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e3f5f3;color:var(--brand-deep);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0b4f4a 0%,#0f766e 55%,#14b8a6 100%);
+  color:#eafaf7;
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(245,158,11,.30),rgba(245,158,11,0) 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);margin-bottom:.4em;color:#fff}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;padding:.2rem .8rem;border-radius:99px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);margin-bottom:1rem;
+}
+.hero p{color:#d5eeea;font-size:1.02rem;max-width:44ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.7rem 1.35rem;border-radius:99px;font-size:.98rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#3a2600;box-shadow:0 8px 22px rgba(245,158,11,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(245,158,11,.45)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#b9e3dd}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+.section{padding:clamp(2.2rem,5.5vw,3.8rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head .kicker{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:1.5px}
+.section-head p{color:var(--ink-2)}
+.section.alt{background:#eef8f7}
+
+/* filters */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.96rem;font-family:inherit;color:var(--ink);background:#fbfefe;
+}
+.toolbar input[type="search"]:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#f7fdfc;color:var(--ink-2);
+  padding:.38rem .85rem;border-radius:99px;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* card grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(15,118,110,.06);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe4e0}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(11,79,74,.86);color:#e6fbf8;
+  font-size:.76rem;padding:.2rem .6rem;border-radius:99px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-2)}
+.price{color:#b45309;font-weight:700}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#f7fdfc;
+  color:var(--ink-2);border-radius:99px;padding:.28rem .68rem;font-size:.82rem;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.icon-btn.liked{background:#fff1e6;border-color:#f7c294;color:#b45309}
+.icon-btn.saved{background:#e3f5f3;border-color:#9fded6;color:var(--brand-deep)}
+.hidden{display:none !important}
+
+/* guide list */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.guide-item{background:#fff;border-left:5px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:0 2px 10px rgba(15,118,110,.06)}
+.guide-item h3{margin-top:0;color:var(--brand-deep)}
+.guide-item p{font-size:.94rem;color:var(--ink-2);margin-bottom:0}
+
+/* time line */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.tl-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;position:relative}
+.tl-card time{display:block;font-weight:800;color:var(--brand);font-size:.95rem;margin-bottom:.3rem}
+.tl-card p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* spotlight / review */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split ul{margin:.8rem 0 1.2rem;display:grid;gap:.5rem}
+.split ul li{padding-left:1.5rem;position:relative;color:var(--ink-2);font-size:.95rem}
+.split ul li::before{content:"✓";position:absolute;left:0;color:var(--brand-2);font-weight:800}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#9fded6;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand-2);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.7rem 0 0;font-size:.94rem;color:var(--ink-2)}
+
+/* newsletter */
+.cta{
+  background:linear-gradient(135deg,#0b4f4a,#0f766e);color:#e6fbf8;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;margin-top:0}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input[type="email"]{
+  flex:1 1 180px;padding:.7rem .9rem;border-radius:99px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.cta input[type="email"]::placeholder{color:#b9e3dd}
+.cta input[type="email"]:focus{outline:2px solid var(--accent);outline-offset:1px}
+.form-msg{font-size:.88rem;color:#ffe6bd;margin:.5rem 0 0;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0b2b28;color:#c3e2de;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#c3e2de;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.4rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#93bcb7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* utilities & interactions */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0b2b28;color:#e9fbf8;padding:.62rem 1.1rem;border-radius:99px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero p{max-width:none}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4%;gap:.15rem;
+    box-shadow:0 12px 24px rgba(11,79,74,.10);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .hero-stats{gap:1rem}
+  .site-footer{padding-bottom:2.4rem}
+}
+@media (max-width:480px){
+  body{font-size:.95rem}
+  .cards{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions .btn{width:100%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"东莞中午一区一区",
+  "url":"https://www.zhongwuyiqu.com/",
+  "description":"东莞中午一区一区是立足东莞的午间生活服务品牌，专注午休时段餐饮、咖啡、书店与短时休憩空间的推荐与团购。",
+  "areaServed":{"@type":"City","name":"东莞"},
+  "foundingDate":"2021-05-01",
+  "sameAs":["https://www.zhongwuyiqu.com/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"东莞中午一区一区",
+  "url":"https://www.zhongwuyiqu.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhongwuyiqu.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="东莞中午一区一区 首页">
+      <span class="logo-mark" aria-hidden="true">午一</span>
+      <span>东莞中午一区一区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav id="primaryNav" class="nav" aria-label="主导航">
+      <a href="#spots">午间好去处</a>
+      <a href="#guide">午休攻略</a>
+      <a href="#timeline">时间轴</a>
+      <a href="#spotlight">精选空间</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">订阅与联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">东莞午间生活指南</span>
+        <h1 id="heroTitle">东莞中午一区一区：把一小时午休过成一天里的小假期</h1>
+        <p>东莞中午一区一区专注上班族的午间时段：不赶路、不将就，从南城到东城，从一碗热气腾腾的汤粉到一杯手冲咖啡，再到能安静坐十五分钟的书店角落。我们把真实探店的经验整理成一张午休地图，让每一次午间出门都有明确的目的地。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#spots">查看午间推荐</a>
+          <a class="btn btn-ghost" href="#guide">阅读午休攻略</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>26</strong><span>已收录午间好去处</span></div>
+          <div><strong>7</strong><span>覆盖主要商圈</span></div>
+          <div><strong>45 分钟</strong><span>平均午间行程时长</span></div>
+          <div><strong>12,000+</strong><span>午间俱乐部成员</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=70" alt="东莞中午一区一区推荐的午间餐厅一角，阳光落在木桌上，适合一人午休就餐" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="spots" aria-labelledby="spotsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">午间好去处</span>
+        <h2 id="spotsTitle">东莞中午一区一区的午间好去处清单</h2>
+        <p>以下地点均按午休时段的可用性挑选：步行或骑行十五分钟内可达、出餐不超过十分钟、有可以安静坐下来的座位。你可以用搜索框或标签快速筛选，也可以点右侧的心形收藏，方便下次午休直接出发。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="sr-only" for="searchInput">搜索午间好去处</label>
+        <input type="search" id="searchInput" placeholder="搜索名称、标签或区域，如「咖啡」「南城」">
+        <div class="chips" role="group" aria-label="按类型筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-tag="轻食" aria-pressed="false" type="button">轻食</button>
+          <button class="chip" data-tag="咖啡" aria-pressed="false" type="button">咖啡</button>
+          <button class="chip" data-tag="书店" aria-pressed="false" type="button">书店</button>
+          <button class="chip" data-tag="休憩" aria-pressed="false" type="button">短时休憩</button>
+          <button class="chip" data-tag="本地味" aria-pressed="false" type="button">本地味</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 8 个推荐去处。</p>
+
+      <div class="cards" id="cardList">
+
+        <article class="card" data-tags="轻食 咖啡" data-keywords="南城 翰林 沙拉 手冲 安静">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=640&q=70" alt="南城午间轻食门店的蔬菜沙拉与冰饮，适合午休快速用餐" loading="lazy" width="640" height="400">
+            <span class="badge">轻食</span>
+          </div>
+          <div class="card-body">
+            <h3>禾间轻食·南城店</h3>
+            <p>出餐约 6 分钟，午间套餐含一份谷物碗与一杯冷萃，靠窗四人桌适合两三位同事小聚，也能安静吃完不被催。</p>
+            <div class="card-meta">
+              <span class="price">人均 42 元</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="咖啡" data-keywords="东城 手冲 午休 轻度 办公">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=640&q=70" alt="东城街角手冲咖啡门店，吧台上的手冲器具与木杯，午间适合短时停留" loading="lazy" width="640" height="400">
+            <span class="badge">咖啡</span>
+          </div>
+          <div class="card-body">
+            <h3>午十二咖啡事务所</h3>
+            <p>主打十五分钟快饮，午间有 18 元手冲小杯，座位密度低、插座充足，坐下处理两封邮件刚刚好。</p>
+            <div class="card-meta">
+              <span class="price">人均 28 元</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="本地味 轻食" data-keywords="莞城 汤粉 老店 午间 排队">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=640&q=70" alt="莞城本地汤粉老店的午间一碗热汤粉，适合午休快速补充能量" loading="lazy" width="640" height="400">
+            <span class="badge">本地味</span>
+          </div>
+          <div class="card-body">
+            <h3>老街汤粉·午市档</h3>
+            <p>十二点前到基本不用等位，汤底当天现熬，加一份卤蛋与青菜，二十分钟吃完还能去隔壁公园走两圈。</p>
+            <div class="card-meta">
+              <span class="price">人均 22 元</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="书店" data-keywords="南城 书店 阅读 午休 安静">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=640&q=70" alt="南城午间阅读角与书架陈列，靠窗座位适合午休时翻阅二十分钟" loading="lazy" width="640" height="400">
+            <span class="badge">书店</span>
+          </div>
+          <div class="card-body">
+            <h3>翻页午间阅读角</h3>
+            <p>午间免费开放四十分钟阅读位，灯光柔和、禁止外放，适合一个人来把一天的节奏慢下来。</p>
+            <div class="card-meta">
+              <span class="price">消费入座</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="休憩" data-keywords="松山湖 小憩 午休室 短时 安静">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=640&q=70" alt="松山湖短时休憩空间的木质躺椅与落地窗，午间可按小时预约" loading="lazy" width="640" height="400">
+            <span class="badge">短时休憩</span>
+          </div>
+          <div class="card-body">
+            <h3>松山湖午睡信号舱</h3>
+            <p>按 30 分钟计费的独立小舱，遮光帘与白噪音可选，午休一小时比趴桌上实在得多。</p>
+            <div class="card-meta">
+              <span class="price">19 元 / 30 分钟</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="轻食 咖啡" data-keywords="万江 三明治 午间 外带">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=640&q=70" alt="万江午间外带三明治与果汁套餐，包装简洁便于带回办公室" loading="lazy" width="640" height="400">
+            <span class="badge">轻食</span>
+          </div>
+          <div class="card-body">
+            <h3>三点三明治·万江档</h3>
+            <p>提前线上下单、到店即取，午间高峰也只需排一分钟，包装不撒不漏，带回工位很省心。</p>
+            <div class="card-meta">
+              <span class="price">人均 26 元</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="本地味" data-keywords="虎门 烧腊 午市 快餐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517244683847-7456b63c5969?auto=format&fit=crop&w=640&q=70" alt="虎门午市烧腊双拼饭，切件整齐配青菜，午休工作餐推荐" loading="lazy" width="640" height="400">
+            <span class="badge">本地味</span>
+          </div>
+          <div class="card-body">
+            <h3>灶头烧腊·虎门午市</h3>
+            <p>午市限定双拼饭，米饭可换少油，十一点半开门，十二点后常需拼桌，赶时间的话建议错峰。</p>
+            <div class="card-meta">
+              <span class="price">人均 32 元</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="休憩 书店" data-keywords="东城 咖啡 阅读 午后 安静">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=640&q=70" alt="东城安静阅读咖啡空间，长桌与暖色吊灯，适合午间专注半小时" loading="lazy" width="640" height="400">
+            <span class="badge">短时休憩</span>
+          </div>
+          <div class="card-body">
+            <h3>半格书咖·东城</h3>
+            <p>书架与吧台同桌，点一杯拿铁即可换一小时安静座位，午间有「二十分钟不打扰」时段。</p>
+            <div class="card-meta">
+              <span class="price">人均 35 元</span>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">午休攻略</span>
+        <h2 id="guideTitle">东莞中午一区一区的午休方法论</h2>
+        <p>午休不是「省下来的时间」，而是一天质量的分水岭。我们结合东莞多数园区的通勤半径与办公节奏，总结出四条可直接照做的午间原则，帮助你把五十分钟用出完整休息的效果。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <h3>先定动线，再选吃法</h3>
+          <p>午休最怕「下楼了但不知道去哪」。东莞中午一区一区建议先确定方向：向南或向北，步行十分钟以内锁定两三家备选。动线固定之后，出餐时间、排队风险、返程时间都会变得可预估，午间不再焦虑。</p>
+        </div>
+        <div class="guide-item">
+          <h3>把吃饭和休息分开</h3>
+          <p>午餐只在 25 分钟内解决，剩下的 20 分钟留给真正的小憩：靠窗坐一会儿、翻几页书、或在花园里走一走。分开执行比一边吃一边刷手机更能恢复注意力，这也是我们最常推荐给午间会员的做法。</p>
+        </div>
+        <div class="guide-item">
+          <h3>错峰十点五十分出门</h3>
+          <p>多数写字楼 12:00 集中下楼，11:40 到 11:55 之间到达门店，往往能少排十分钟。对需要外带的人，提前十五分钟线上下单、到店即走，是东莞中午一区一区实测最省时的午间策略。</p>
+        </div>
+        <div class="guide-item">
+          <h3>给午间留一个固定选项</h3>
+          <p>做决定同样消耗精力。把常去的一两家店设成「固定午间选项」，只在有心情时探索新的地方。午间的目的是休息，不是完成一次探店任务，东莞中午一区一区的清单永远只是备选，不是任务清单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">午间时间轴</span>
+        <h2 id="timelineTitle">从十一点半到两点：午间一小时怎么排</h2>
+        <p>把午间拆成四段，每段都有明确目标。你可以按自己的下班时间整体平移，节奏不变、顺序不变。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-card">
+          <time>11:30</time>
+          <p>出门前十分钟把要办的事对齐：吃什么、走哪条路、是否需要带回一份。顺手在手机上完成线上下单，减少现场等待。</p>
+        </div>
+        <div class="tl-card">
+          <time>11:50</time>
+          <p>抵达门店。优先选择靠窗或靠墙的位置，包里放耳机与充电宝。这个时段人少、出餐最快，也最容易拍下干净的画面。</p>
+        </div>
+        <div class="tl-card">
+          <time>12:15</time>
+          <p>用餐结束，进入休憩段。去书店角落、咖啡吧台或园区小绿地，目标是让眼睛离开屏幕，让脊柱离开椅背。</p>
+        </div>
+        <div class="tl-card">
+          <time>13:40</time>
+          <p>返程与收尾。整理下午清单，喝一杯温水。回到工位不必立刻开工，先看两分钟窗口外的天光，让注意力平稳落回来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="spotlight" aria-labelledby="spotlightTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="东莞中午一区一区精选的午间空间，咖啡杯与窗外街景，安静且适合短时停留" loading="lazy" width="800" height="640">
+      </figure>
+      <div>
+        <span class="kicker">本期精选</span>
+        <h2 id="spotlightTitle">半格书咖：把二十分钟还给阅读</h2>
+        <p>东城的半格书咖是我们今年十二月的午间精选空间。它没有刻意营造「打卡感」，只是把书架、吧台和长桌摆在一个合理的距离上，让一个人坐下时不尴尬，两个人小声说话也不打扰旁边。</p>
+        <ul>
+          <li>午间 11:30—13:30 提供「二十分钟不打扰」时段，桌面不清理、不催促</li>
+          <li>书架开放取阅，每本书附一张手写短评，读完放回原处即可</li>
+          <li>靠窗四人桌有独立插座，适合处理短暂的午间事务</li>
+          <li>步行十分钟内有两条返回办公区的路线，返程不绕路</li>
+        </ul>
+        <div class="hero-actions" style="margin-top:0">
+          <button class="btn btn-primary" id="likeBtn" type="button">♥ 点赞 <span id="likeCount">328</span></button>
+          <button class="btn btn-ghost" id="copyBtn" type="button" style="color:var(--brand-deep);border-color:var(--line);background:#fff">复制本段链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于东莞中午一区一区的疑问</h2>
+        <p>我们把午间会员最常提到的几个问题整理在这里，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>东莞中午一区一区只推荐南城的店吗？</summary>
+          <p>不是。目前收录覆盖南城、东城、莞城、万江、松山湖与虎门等区域，后续会按会员的办公地反馈逐步扩充。南城因写字楼密集，选择相对更多，但每个区域都保证有可步行抵达的午间选项。</p>
+        </details>
+        <details>
+          <summary>午间推荐的店需要提前预约吗？</summary>
+          <p>绝大多数轻食、咖啡与本地味门店无需预约，直接到店即可。只有短时休憩类空间建议提前一小时在线上锁定时段，午间高峰期能避免在门口等待。</p>
+        </details>
+        <details>
+          <summary>一个人午休去这些地方会不会不方便？</summary>
+          <p>完全不会。我们的筛选标准之一就是「单人友好」：吧台座位、单人桌、靠窗单人位都优先考虑。多数门店中午都有独自用餐或独自阅读的客人，一个人坐下并不显眼。</p>
+        </details>
+        <details>
+          <summary>清单上的价格会变动吗？</summary>
+          <p>会。午间套餐和时令菜价格随门店调整，页面标示为参考人均，具体以门店当下价格为准。如果你发现明显偏差，可以通过页脚的联系方式告诉我们，我们会尽快更新。</p>
+        </details>
+        <details>
+          <summary>为什么强调错峰出门？</summary>
+          <p>东莞多数园区的午间集中下楼时间在 12:00 前后，提前十到十五分钟能显著缩短排队时长。错峰不只是为了快，更是为了让午间这段有限的时间真正属于休息。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">订阅午间简报，每周一封</h2>
+          <p>每周一次，把东莞中午一区一区新发现的午间好去处、当季午市套餐变化与短时休憩空间整理成一份清单，发到你的邮箱。我们不发广告，只发亲测过的地方。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label class="sr-only" for="emailInput">邮箱地址</label>
+            <input type="email" id="emailInput" placeholder="你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>东莞中午一区一区</h4>
+      <p style="font-size:.92rem;color:#a8ccc7">立足东莞的午间生活服务品牌，专注午休时段餐饮、咖啡、书店与短时休憩空间的推荐，让午间一小时回到生活本身。</p>
+    </div>
+    <div>
+      <h4>浏览</h4>
+      <ul>
+        <li><a href="#spots">午间好去处</a></li>
+        <li><a href="#guide">午休攻略</a></li>
+        <li><a href="#timeline">午间时间轴</a></li>
+        <li><a href="#spotlight">本期精选</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>服务</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">订阅简报</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <ul>
+        <li>邮箱：hello@zhongwuyiqu.com</li>
+        <li>服务时间：周一至周六 10:00—19:00</li>
+        <li>区域：东莞·南城</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">
+    <span>© 2026 东莞中午一区一区 版权所有</span>
+    <span>午间生活指南 · 东莞午休消费商圈</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var filterNote=document.getElementById('filterNote');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.dataset.tags||'');
+      var kw=(card.dataset.keywords||'').toLowerCase();
+      var text=card.textContent.toLowerCase()+' '+kw;
+      var tagOk=activeTag==='全部' || tags.indexOf(activeTag)>-1;
+      var qOk=q==='' || text.indexOf(q)>-1;
+      var show=tagOk && qOk;
+      card.classList.toggle('hidden',!show);
+      if(show) visible++;
+    });
+    filterNote.textContent='当前显示 '+visible+' 个推荐去处'+(activeTag!=='全部'?'（标签：'+activeTag+'）':'')+(q?'（关键词：'+searchInput.value.trim()+'）':'')+'。';
+    if(visible===0){
+      filterNote.textContent='没有找到匹配的午间去处，试试「咖啡」「南城」等关键词。';
+    }
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      activeTag=chip.dataset.tag;
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入午间收藏清单':'已从收藏中移除');
+    });
+  });
+
+  /* 点赞数字变化 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  if(likeBtn){
+    likeBtn.addEventListener('click',function(){
+      var n=parseInt(likeCount.textContent,10);
+      if(liked){likeCount.textContent=n-1;liked=false;likeBtn.style.opacity='.8';}
+      else{likeCount.textContent=n+1;liked=true;likeBtn.style.opacity='1';}
+      showToast(liked?'感谢点赞，已记录你的偏好':'已取消点赞');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var link=window.location.origin+window.location.pathname+'#spotlight';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，可分享给同事');
+        }).catch(function(){
+          showToast('链接已生成：'+link);
+        });
+      }else{
+        showToast('链接已生成：'+link);
+      }
+    });
+  }
+
+  /* 订阅表单反馈 */
+  var subForm=document.getElementById('subForm');
+  var formMsg=document.getElementById('formMsg');
+  var emailInput=document.getElementById('emailInput');
+  if(subForm){
+    subForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      var v=emailInput.value.trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+        formMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+        emailInput.focus();
+        return;
+      }
+      formMsg.textContent='订阅成功！下一封午间简报将发送至 '+v;
+      emailInput.value='';
+      showToast('已订阅午间简报');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
